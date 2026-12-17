@@ -1,0 +1,31 @@
+# 运行时与临时文件
+__pycache__/
+*.pyc
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+node_modules/
+.venv/
+venv/
+*.log
+*.tmp
+
+# 会话交接属于现场记录，不进版本库
+1-中文记忆库/会话交接/*
+!1-中文记忆库/会话交接/.gitkeep
+
+# 本地状态
+.agents/__pycache__/
+.agents/check-cache.json
+.agents/bootstrap.lock
+.agents/.v8-start-*/
+
+# 禁止提交密钥与本地数据库
+.env
+*.pem
+*.key
+*.db
+*.sqlite
+*.sqlite3
+
+.agents/upgrade-transaction.json

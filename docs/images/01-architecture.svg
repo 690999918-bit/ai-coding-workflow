@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 660" width="760" height="660" role="img" aria-label="01 V8.1 整体架构图">
+  <defs>
+    <style>
+      .font { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .title { font-size: 16px; font-weight: 700; text-anchor: middle; }
+      .sub { font-size: 12.5px; font-weight: 400; text-anchor: middle; }
+      .chip { font-size: 13px; font-weight: 600; text-anchor: middle; fill: #065f46; }
+      .label { font-size: 12.5px; font-weight: 600; text-anchor: middle; fill: #475569; }
+      .line { fill: none; stroke: #94a3b8; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <!-- 外层卡片底板 -->
+  <rect x="8" y="8" width="744" height="644" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- 1. 主人 -->
+  <rect x="245" y="30" width="270" height="58" rx="11" fill="#f5f0ff" stroke="#a78bfa" stroke-width="1.6"/>
+  <text x="380" y="54" class="font title" fill="#4c1d95">主人（项目负责人）</text>
+  <text x="380" y="75" class="font sub" fill="#6d28d9">需求 · 体验 · 决策 · 危险授权</text>
+
+  <line x1="380" y1="88" x2="380" y2="114" class="line" marker-end="url(#arrow)"/>
+
+  <!-- 2. 主开发 AI（三端通用） -->
+  <rect x="175" y="118" width="410" height="62" rx="11" fill="#edf5ff" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="380" y="143" class="font title" fill="#1e3a8a">主开发 AI（克劳德 · 反重力 · Codex 通用）</text>
+  <text x="380" y="165" class="font sub" fill="#2563eb">理解需求 · 精准定位 · 编码 · 自测 · 通俗汇报</text>
+
+  <line x1="380" y1="180" x2="380" y2="206" class="line" marker-end="url(#arrow)"/>
+
+  <!-- 3. 轻量工作流控制层（3x2 工整网格） -->
+  <rect x="52" y="210" width="656" height="148" rx="14" fill="#ecfdf3" stroke="#34d399" stroke-width="1.6"/>
+  <text x="380" y="236" class="font title" fill="#065f46">轻量工作流控制层（纯本地 Python + Git · 0 Token 消耗）</text>
+
+  <!-- 第一排 3 格 -->
+  <rect x="74" y="252" width="194" height="40" rx="8" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.2"/>
+  <text x="171" y="277" class="font chip">任务风险底线判定</text>
+
+  <rect x="283" y="252" width="194" height="40" rx="8" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.2"/>
+  <text x="380" y="277" class="font chip">多词精准上下文检索</text>
+
+  <rect x="492" y="252" width="194" height="40" rx="8" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.2"/>
+  <text x="589" y="277" class="font chip">80% 防失忆与记忆体检</text>
+
+  <!-- 第二排 3 格 -->
+  <rect x="74" y="304" width="194" height="40" rx="8" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.2"/>
+  <text x="171" y="329" class="font chip">快照挂载依赖真测试</text>
+
+  <rect x="283" y="304" width="194" height="40" rx="8" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.2"/>
+  <text x="380" y="329" class="font chip">SHA-256 验收指纹绑定</text>
+
+  <rect x="492" y="304" width="194" height="40" rx="8" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.2"/>
+  <text x="589" y="329" class="font chip">事前门禁与事务回滚</text>
+
+  <line x1="380" y1="358" x2="380" y2="384" class="line" marker-end="url(#arrow)"/>
+
+  <!-- 4. 程序判定复审要求 -->
+  <rect x="225" y="388" width="310" height="46" rx="10" fill="#fff7ed" stroke="#fb923c" stroke-width="1.6"/>
+  <text x="380" y="416" class="font title" fill="#9a3412">程序判定复审要求</text>
+
+  <!-- 左右对称正交分叉 -->
+  <path d="M 225 411 H 175 V 460" class="line" marker-end="url(#arrow)"/>
+  <path d="M 535 411 H 585 V 460" class="line" marker-end="url(#arrow)"/>
+  <rect x="142" y="422" width="66" height="22" rx="4" fill="#ffffff"/>
+  <text x="175" y="438" class="font label">低风险</text>
+  <rect x="546" y="422" width="78" height="22" rx="4" fill="#ffffff"/>
+  <text x="585" y="438" class="font label">中高风险</text>
+
+  <!-- 左：程序检查通过 -->
+  <rect x="65" y="464" width="220" height="48" rx="10" fill="#ecfdf3" stroke="#34d399" stroke-width="1.6"/>
+  <text x="175" y="493" class="font title" fill="#065f46">程序检查通过</text>
+
+  <!-- 右：独立 AI 复审 -->
+  <rect x="475" y="464" width="220" height="48" rx="10" fill="#fff7ed" stroke="#fb923c" stroke-width="1.6"/>
+  <text x="585" y="493" class="font title" fill="#9a3412">独立 AI 技术复审</text>
+
+  <!-- 左右对称正交汇合 -->
+  <path d="M 175 512 V 532 H 380 V 544" class="line" marker-end="url(#arrow)"/>
+  <path d="M 585 512 V 532 H 380" class="line"/>
+
+  <!-- 5. 生成中文验收报告 -->
+  <rect x="195" y="548" width="370" height="42" rx="10" fill="#edf5ff" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="380" y="574" class="font title" fill="#1e3a8a">自动生成通俗中文验收报告</text>
+
+  <!-- 6. 主人验收 · 任务归档 -->
+  <rect x="195" y="598" width="370" height="42" rx="10" fill="#ecfdf3" stroke="#34d399" stroke-width="1.6"/>
+  <text x="380" y="624" class="font title" fill="#065f46">主人体验验收 · 按授权提交 · 确认归档</text>
+</svg>

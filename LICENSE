@@ -1,0 +1,47 @@
+V8.1 轻量智能工程底座 — 署名-非商业性使用源码公开协议
+Attribution-NonCommercial Source-Available License
+
+Copyright (c) 2026 MK-XUE
+原始项目出处（Source）：https://github.com/690999918-bit/ai-coding-workflow
+
+本协议适用于本仓库中的全部脚本、规则文档、模板与测试代码（以下简称“本软件”）。
+使用、复制、修改或分发本软件，即表示你同意遵守以下全部条款：
+
+一、允许的使用（非商业用途）
+在同时满足“必须写明出处”和“仅限非商业用途”的前提下，任何人均可免费：
+1. 下载、阅读、学习、复制和运行本软件；
+2. 基于本软件进行修改、二次开发或用于个人/教学/开源研究等非商业项目；
+3. 转发、分享本软件或其修改版本（仅限免费、非商业渠道）。
+
+二、必须写明出处（署名要求）
+任何复制、引用、二次修改、转载、视频/图文教程演示或分发本软件的行为，均必须以清晰可见的方式：
+1. 保留本文件（LICENSE）及原有版权声明，不得删除或篡改；
+2. 明确注明原作者署名与原始项目出处链接；
+3. 若你对本软件做了修改，必须明确说明修改了哪些内容，不得冒充原作者或将本软件宣称为你自己的原创作品。
+
+三、禁止商业用途（商用须另行授权）
+未经原作者事先书面授权，严禁将本软件（无论原版或修改版）用于任何直接或间接以营利为目的的商业场景，包括但不限于：
+1. 直接打包售卖、收费下载、付费社群/知识星球/课程附赠分发；
+2. 集成到商业软件、收费插件、SaaS 服务或外包交付项目中对外收费或商业运营；
+3. 作为企业/机构内部生产研发流程的标准工具进行商业化部署使用；
+4. 任何去除署名或换皮后的商业推广与变现行为。
+
+如需商业使用、企业部署或定制授权，请联系原作者获取书面商业授权。
+
+四、免责声明（AS-IS）
+本软件按“原样”（AS IS）提供，不作任何明示或暗示的担保（包括但不限于适销性、特定用途适用性及不侵权担保）。在任何情况下，原作者均不对因使用或无法使用本软件而导致的任何直接、间接、附带或后果性损失承担责任。
+
+----------------------------------------------------------------------
+English Summary (For International Users)
+
+Permission is hereby granted, free of charge, to use, copy, modify, and
+redistribute this software strictly for NON-COMMERCIAL purposes (such as
+personal learning, research, or non-commercial projects), provided that:
+1. Attribution: You MUST retain this LICENSE file, preserve all copyright
+   notices, clearly credit the original author and link back to the original
+   repository, and indicate any modifications made.
+2. Non-Commercial: You may NOT use, bundle, sell, offer as a service, or
+   deploy this software (original or modified) for any direct or indirect
+   commercial purpose without prior written permission from the author.
+3. No Warranty: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED.

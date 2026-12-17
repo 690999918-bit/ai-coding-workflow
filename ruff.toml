@@ -1,0 +1,7 @@
+target-version = "py312"
+line-length = 100
+include = ["V8.1-工具/*.py", "V8.1-测试/*.py", "V8.1-母版/.agents/scripts/*.py"]
+exclude = ["V8.1-模板", "V8.1-母版/.agents/templates", "V8.1-升级备份"]
+
+[lint]
+select = ["E7", "E9", "F6", "F7", "F8"]

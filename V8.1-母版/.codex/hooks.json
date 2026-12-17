@@ -1,0 +1,71 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -B -X utf8 -c \"import pathlib,runpy;M='1-\\u4e2d\\u6587\\u8bb0\\u5fc6\\u5e93/00-\\u9879\\u76ee\\u603b\\u89c8\\u4e0e\\u4ee3\\u7801\\u5730\\u56fe.md';T='00-\\u6807\\u51c6\\u9879\\u76ee\\u6837\\u677f';p=pathlib.Path.cwd().resolve();r=next((d for d in (p,*p.parents) if (d/M).is_file() or (d/'.git').exists() or d.name==T),None);s=r/'.agents/scripts/context_hook.py' if r and r.name!=T and (r/M).is_file() else None;runpy.run_path(str(s),run_name='__main__') if s and s.is_file() else print('{}')\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -B -X utf8 -c \"import pathlib,runpy;M='1-\\u4e2d\\u6587\\u8bb0\\u5fc6\\u5e93/00-\\u9879\\u76ee\\u603b\\u89c8\\u4e0e\\u4ee3\\u7801\\u5730\\u56fe.md';T='00-\\u6807\\u51c6\\u9879\\u76ee\\u6837\\u677f';p=pathlib.Path.cwd().resolve();r=next((d for d in (p,*p.parents) if (d/M).is_file() or (d/'.git').exists() or d.name==T),None);s=r/'.agents/scripts/context_hook.py' if r and r.name!=T and (r/M).is_file() else None;runpy.run_path(str(s),run_name='__main__') if s and s.is_file() else print('{}')\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "^Bash$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -B -X utf8 -c \"import pathlib,runpy;M='1-\\u4e2d\\u6587\\u8bb0\\u5fc6\\u5e93/00-\\u9879\\u76ee\\u603b\\u89c8\\u4e0e\\u4ee3\\u7801\\u5730\\u56fe.md';T='00-\\u6807\\u51c6\\u9879\\u76ee\\u6837\\u677f';p=pathlib.Path.cwd().resolve();r=next((d for d in (p,*p.parents) if (d/M).is_file() or (d/'.git').exists() or d.name==T),None);s=r/'.agents/scripts/context_hook.py' if r and r.name!=T and (r/M).is_file() else None;runpy.run_path(str(s),run_name='__main__') if s and s.is_file() else print('{}')\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -B -X utf8 -c \"import pathlib,runpy;M='1-\\u4e2d\\u6587\\u8bb0\\u5fc6\\u5e93/00-\\u9879\\u76ee\\u603b\\u89c8\\u4e0e\\u4ee3\\u7801\\u5730\\u56fe.md';T='00-\\u6807\\u51c6\\u9879\\u76ee\\u6837\\u677f';p=pathlib.Path.cwd().resolve();r=next((d for d in (p,*p.parents) if (d/M).is_file() or (d/'.git').exists() or d.name==T),None);s=r/'.agents/scripts/context_hook.py' if r and r.name!=T and (r/M).is_file() else None;runpy.run_path(str(s),run_name='__main__') if s and s.is_file() else print('{}')\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -B -X utf8 -c \"import pathlib,runpy;M='1-\\u4e2d\\u6587\\u8bb0\\u5fc6\\u5e93/00-\\u9879\\u76ee\\u603b\\u89c8\\u4e0e\\u4ee3\\u7801\\u5730\\u56fe.md';T='00-\\u6807\\u51c6\\u9879\\u76ee\\u6837\\u677f';p=pathlib.Path.cwd().resolve();r=next((d for d in (p,*p.parents) if (d/M).is_file() or (d/'.git').exists() or d.name==T),None);s=r/'.agents/scripts/context_hook.py' if r and r.name!=T and (r/M).is_file() else None;runpy.run_path(str(s),run_name='__main__') if s and s.is_file() else print('{}')\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -B -X utf8 -c \"import pathlib,runpy;M='1-\\u4e2d\\u6587\\u8bb0\\u5fc6\\u5e93/00-\\u9879\\u76ee\\u603b\\u89c8\\u4e0e\\u4ee3\\u7801\\u5730\\u56fe.md';T='00-\\u6807\\u51c6\\u9879\\u76ee\\u6837\\u677f';p=pathlib.Path.cwd().resolve();r=next((d for d in (p,*p.parents) if (d/M).is_file() or (d/'.git').exists() or d.name==T),None);s=r/'.agents/scripts/context_hook.py' if r and r.name!=T and (r/M).is_file() else None;runpy.run_path(str(s),run_name='__main__') if s and s.is_file() else print('{}')\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

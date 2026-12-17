@@ -1,0 +1,19 @@
+{
+  "version": "8.1.0",
+  "name": "待填项目名",
+  "slug": "unnamed",
+  "code_template": "",
+  "code_layout": "module",
+  "framework": "",
+  "limits": {
+    "max_lines": 500,
+    "max_nesting": 3,
+    "entry_bytes": 6144,
+    "topic_bytes": 4096
+  },
+  "banned_words": [],
+  "grandfathered": {},
+  "protected_paths": [],
+  "check_cmd": "",
+  "isolate_check": false
+}
